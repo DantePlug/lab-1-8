@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cougar MX330-G — Корпус для справжніх</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0f0f1a;
+            padding: 40px 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 420px;
+            background: #1a1a2e;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            background: #333; /* на випадок якщо фото не завантажиться */
+        }
+
+        .card-body {
+            padding: 24px;
+            color: #eee;
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+            color: #00d4ff;
+        }
+
+        .props {
+            margin-bottom: 24px;
+            line-height: 1.8;
+        }
+
+        .prop-name {
+            color: #00d4ff;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        .btns {
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-buy {
+            background: #00d4ff;
+            color: #000;
+        }
+
+        .btn-buy:hover { background: #00ffaa; }
+
+        .btn-fav {
+            background: #333;
+            color: #fff;
+        }
+
+        .btn-fav:hover {
+            background: #555;
+        }
+
+        .btn-delete {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .btn-delete:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- якщо в тебе є своя фотка — міняй src, якщо нема — залишиться гарний фон -->
+        <img src="case.jpg" alt="Корпус Cougar MX330-G" class="card-img">
+
+        <div class="card-body">
+            <h2 class="card-title">Cougar MX330-G</h2>
+            
+            <div class="props">
+                <p><span class="prop-name">Розміри:</span> 198 × 423 × 450 мм</p>
+                <p><span class="prop-name">Материнки:</span> ATX / mATX / Mini-ITX</p>
+                <p><span class="prop-name">БЖ:</span> немає (купуєш окремо, як мужик)</p>
+                <p><span class="prop-name">Фронт:</span> 2×USB 3.0, 1×USB 2.0, HD Audio</p>
+                <p><span class="prop-name">Вікно:</span> акрилова боковина (хвастайся підсвіткою)</p>
+            </div>
+
+            <div class="btns">
+                <button class="btn btn-buy">Купити</button>
+                <button class="btn btn-fav">♡ В обране</button>
+                <button class="btn btn-delete">Видалити</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
